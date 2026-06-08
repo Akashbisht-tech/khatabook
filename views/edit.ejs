@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="nav">
+        <div class="header">
+            <h2>khaatabooks</h2>
+        </div>
+        <div class="headermain">
+            <a href="/">home</a>
+            <a href="/create">create new hisab</a>
+        </div>
+    </div>
+    <form action=/update/<%= date %> method="post">
+        <h2>khaatabook</h2>
+        <h5>you are editing hisab of <%= date.split(".")[0] %> </h5>
+        <p>old data</p>
+        <textarea class="large-textarea1" name="edittext1" placeholder = "your old hisab" >  <%=data %></textarea> 
+        <br><br>
+        <textarea class="large-textarea2" name="edittext2"  placeholder="write your new hisab kitab"></textarea>
+        <br><br>
+        <button>update hisab</button>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav">
+        <div class="header">
+            <h2>khaatabooks</h2>
+        </div>
+        <div class="headermain">
+            <a href="/">home</a>
+            <a href="/create">create new hisab</a>
+        </div>
+    </div>
+
+
+    <h5>all hisab kitab</h5>
+    <div class="main">
+        <%if(files.length === 0) { %>
+            <h3> No such file  </h3>
+        <% } else { %>
+         <% files.forEach(data => { %>
+            <div class="inside-main">
+                <p><%= data.split(".")[0] %></p>
+                <a href="/details/<%= data %>" >arrow</a>
+                <a href="/edit/<%= data %>">edit</a>
+                <a href="/delete/<%= data  %>">delete</a>
+            </div>
+        <br><br>
+            <% }) %>
+        <% } %>
+
+    </div>
+
+</body>
+</html>
